@@ -3,6 +3,7 @@ https://t.me/proxy?server=138.201.223.100&port=8443&secret=dd104462821249bd7ac51
 https://t.me/proxy?server=168.119.142.41&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
 https://t.me/proxy?server=2.29.140.130&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=37.49.227.53&port=8443&secret=dd104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=46.225.254.8&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=4x4.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c
 https://t.me/proxy?server=5.222.109.80&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=5.222.113.249&port=8443&secret=dd104462821249bd7ac519130220c25d09
@@ -40,6 +41,7 @@ https://t.me/proxy?server=87.248.144.159&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt
 https://t.me/proxy?server=87.248.144.188&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=87.248.144.49&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=88.99.108.15&port=8443&secret=dd104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=88.99.30.72&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=91.107.160.196&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
 https://t.me/proxy?server=95.182.91.199&port=443&secret=197f462f1b8d59a053ea0a90fe6cd660
 https://t.me/proxy?server=95.182.91.199&port=443&secret=7hl_Ri8bjVmgU-oKkP5s1mBzNS5kaWdpa2FsYS5jb20=
